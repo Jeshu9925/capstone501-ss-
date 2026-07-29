@@ -1,0 +1,16 @@
+{
+  // Show node_modules in Explorer for the client project
+  "files.exclude": {
+    "**/node_modules": false,
+    "**/.git": true
+  },
+  "search.exclude": {
+    "**/node_modules": false
+  }
+
+  ,
+  "explorer.excludeGitIgnore": false,
+  "files.watcherExclude": {
+    "**/node_modules/**": false
+  }
+}
